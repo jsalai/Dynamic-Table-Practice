@@ -14,12 +14,18 @@ public:
         //TODO: implement the constructor
         //when created the table should have space for one element
         //variable `size` and `last` should be set accordingly
-
+        table = new int [4];
+        for(int i = 0; i < 3; i++) {
+            table[i] = 0;   
+        }
+        size = table.size();
+        last = table[size - 1];
     }
 
     ~DynamicTable(){
         //TODO: implement the destructor
         //when destroyed you should call explicitly the destructor for the array
+        delete [] table;
     }
 
     inline int get_n_resize(){return n_resize_called;}
