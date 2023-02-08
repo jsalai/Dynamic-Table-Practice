@@ -5,7 +5,7 @@ void DynamicTable::insert(int value, bool dummy_version) {
     //add a new element in the table
     //use `dummy_version` to decide which version of resize you want to call
     if(last == size) { //if table is full
-        if(dummy_version) {
+        if(dummy_version == false) {
             resize();
         }else {
             resize_dummy();
