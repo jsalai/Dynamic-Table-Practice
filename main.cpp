@@ -46,8 +46,8 @@ int main() {
              }
              time.stop();
              total_time_from_resize += time.getElapsedTime();
-     }*/
-     cout << total_time_from_resizedummy << " " << total_time_from_resize << endl;
+     }
+     cout << total_time_from_resizedummy << " " << total_time_from_resize << endl;*/
     // //STEP 3 END
     // //--------------------------------------------------------------
     
