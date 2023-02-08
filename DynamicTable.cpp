@@ -36,7 +36,7 @@ void DynamicTable::resize() {
     for(int i = 0; i < size; i++) { //copy elements over
         table2[i] = table[i];
     }  
-    delete {} table; //deallocate table
+    delete [] table; //deallocate table
     table = table2;
     size *= 2;
 }
