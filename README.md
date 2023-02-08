@@ -51,9 +51,11 @@ Once you are confident your implementation is working, uncomment the lines corre
 
 Now we are going to use `Timer` to start tracking the time needed to perform the insertions into a table. Start modifying the value `n_insertions` using increasing values for your insertions. For example, 10, 100, 1000, 3000.
 
-What results are you obtaining in terms fo time? How can you justify such a behavior and increase in time performance?
+What results are you obtaining in terms of time? How can you justify such a behavior and increase in time performance?
 
 [ OPEN THIS README FILE AND WRITE HERE YOUR ANSWER ]
+
+The higher the number of insertions, the more time. This is because the more insertions that are made, the longer it takes for each resizing of the table.
 
 
 ### Step 4 - Visualize results [OPTIONAL]
