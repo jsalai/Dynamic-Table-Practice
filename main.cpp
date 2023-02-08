@@ -25,7 +25,7 @@ int main() {
 
     // //STEP 3
     // //--------------------------------------------------------------
-    Timer time;
+    /*Timer time;
     float total_time_from_resizedummy = 0;
     float total_time_from_resize = 0;
 
@@ -46,7 +46,7 @@ int main() {
              }
              time.stop();
              total_time_from_resize += time.getElapsedTime();
-     }
+     }*/
      cout << total_time_from_resizedummy << " " << total_time_from_resize << endl;
     // //STEP 3 END
     // //--------------------------------------------------------------
