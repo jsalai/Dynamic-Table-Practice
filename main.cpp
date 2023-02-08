@@ -25,29 +25,29 @@ int main() {
 
     // //STEP 3
     // //--------------------------------------------------------------
-    // Timer time;
-    // float total_time_from_resizedummy = 0;
-    // float total_time_from_resize = 0;
+    Timer time;
+    float total_time_from_resizedummy = 0;
+    float total_time_from_resize = 0;
 
-    // for(int op=1; op<n_insertions; op++){
+    for(int op=1; op<n_insertions; op++){
         
-    //         DynamicTable table1 = DynamicTable();
-    //         time.start();
-    //         for(int i=0; i<op; i++){
-    //             table1.insert(i, true);
-    //         }
-    //         time.stop();
-    //         total_time_from_resizedummy += time.getElapsedTime();
+             DynamicTable table1 = DynamicTable();
+             time.start();
+             for(int i=0; i<op; i++){
+                 table1.insert(i, true);
+             }
+             time.stop();
+             total_time_from_resizedummy += time.getElapsedTime();
 
-    //         DynamicTable table2 = DynamicTable();
-    //         time.start();
-    //         for(int i=1; i<op; i++){
-    //             table2.insert(i, false);
-    //         }
-    //         time.stop();
-    //         total_time_from_resize += time.getElapsedTime();
-    // }
-    // cout << total_time_from_resizedummy << " " << total_time_from_resize << endl;
+             DynamicTable table2 = DynamicTable();
+             time.start();
+             for(int i=1; i<op; i++){
+                 table2.insert(i, false);
+             }
+             time.stop();
+             total_time_from_resize += time.getElapsedTime();
+     }
+     cout << total_time_from_resizedummy << " " << total_time_from_resize << endl;
     // //STEP 3 END
     // //--------------------------------------------------------------
     
